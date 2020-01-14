@@ -9,5 +9,24 @@ Il progetto risulterà in una gestione dei dati attraverso un DataBase che conte
 
 Il prodotto finale dovrà essere alla portata anche dei meno esperti, implementando la velocità e facilità di ricerca. Quindi uno dei componenti principali a cui dedicare tempo è l’interfaccia front-end, che deve essere user-friendly e facile da utilizzare.
 
+## Obiettivi
+1. Gestione capi di abbigliamento nei magazzini
 
+    I. Aggiunta di un prodotto nel sistema
 
+        a. inserimento di un capo
+            - attributi: codice capo, sesso, tipo, taglia, marca, colore, costo, materiale e immagine
+        b. inserimento di un prodotto generico (portafogli, borse, deodorante, trucchi, etc.)
+            - attributi: codice prodotto, tipo, marca, colore, costo, materiale e immagine 
+        c. inserimento di una calzatura
+            - attributi: codice calzatura, sesso, tipo, taglia, marca, colore, costo e immagine
+    II. Ricerca di un prodotto nel sistema
+
+        i. ricerca con singolo elemento
+        ii. ricerca con elementi multipli
+            a. tipo-marca
+            b. tipo-sesso
+            c. tipo-colore
+            d. tipo-costo
+            e. marca-colore
+            f. costo-materiale
