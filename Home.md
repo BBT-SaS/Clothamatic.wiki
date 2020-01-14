@@ -3,4 +3,4 @@
 
 La mia azienda, BBT SAS, è incaricata di gestire il progetto di informatizzazione dei negozi di una catena di abbigliamento. Gli utenti finali che potranno utilizzare la nostra applicazione saranno sia i clienti che il personale dei negozi.
 
-Più informazioni nel [project charter](./Project-Charter).
+Più informazioni nel [Project Charter](./Project-Charter).
