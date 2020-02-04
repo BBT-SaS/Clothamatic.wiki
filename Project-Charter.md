@@ -1,13 +1,15 @@
-## Breve descrizione del problema
+## Breve descrizione del progetto
 
-Il  progetto è stato preso in  considerazione in quanto risolve il problema fondamentale dell’organizzazione dei capi di abbigliamento in una complessa catena di negozi. Si vuole realizzare un server centralizzato, contenente le informazioni dei prodotti presenti nel magazzino di ogni negozio, così da facilitare la prenotazione da parte del cliente che cerca un determinato capo. Ogni capo dovrà essere legato al negozio in cui è conservato. 
+La richiesta è stato presa in  considerazione in quanto risolve il problema fondamentale dell’organizzazione dei capi di abbigliamento in una complessa catena di negozi. Si vuole realizzare un server accessibile a qualunque sede, contenente le informazioni dei prodotti presenti nel magazzino, così da facilitare la prenotazione da parte del cliente che cerca un determinato capo. Ogni capo dovrà essere legato al negozio in cui è conservato.
 
-I commessi saranno gli unici ad accedere al server. Dovranno avere un account, verificato al primo accesso al server. L’accesso dovrebbe quindi essere criptato per garantire sicurezza, attraverso algoritmi di criptazione a chiave asimmetrica.
+Esisteranno due tipi di utenti che possono accedere al database: i commessi e gli utenti. I dipendenti dovranno avere un account, verificato al primo accesso al server. Gli utenti invece potranno cercare i capi presenti nel magazzino attraverso uno degli appositi terminali, che dovranno essere situati in ogni sede.
 
 ## Risultati attesi
-Il progetto risulterà in una gestione dei dati attraverso un DataBase che conterrà le informazioni geografiche e fiscali dei negozi, la descrizione dei capi o accessori in vendita con i prezzi e taglia (se necessario). L’applicazione che gestirà le manipolazioni dei dati nel DB sarà scritta con Java, e comunicherà con le applicazioni client attraverso il protocollo TCP, che permette ai pacchetti di arrivare sicuramente a destinazione. Quindi non bisognerà preoccuparsi per una possibile dispersione di file. 
+Il progetto risulterà in una gestione di due parti fondamentali: il front-end e il back-end. I dati di ogni capo saranno salvati  in un database che conterrà le informazioni geografiche e fiscali dei negozi, la descrizione dei capi o accessori in vendita con i prezzi e taglia (se necessario). L'interfaccia utente dovrà essere differente per il tipo di utente che si considera:
+ * per i dipendenti, si prevede un login che permetterà di accedere a funzionalità più avanzate, come l'aggiunta, la modifica e la rimozione di un capo.
+ * per i clienti non è necessario il login, e avranno due scelte: cercare se un capo è disponibile in negozio e prenotarlo. Alla scelta di prenotazione l'utente dovrà compilare un form con le sue informazioni di contatto.
 
-Il prodotto finale dovrà essere alla portata anche dei meno esperti, implementando la velocità e facilità di ricerca. Quindi uno dei componenti principali a cui dedicare tempo è l’interfaccia front-end, che deve essere user-friendly e facile da utilizzare.
+**Uno dei componenti principali a cui dedicare tempo è l’interfaccia front-end. Il prodotto finale dovrà essere user-friendly e facile da utilizzare anche per i meno esperti.**
 
 ## Obiettivi
 1. Gestione capi di abbigliamento nei magazzini
