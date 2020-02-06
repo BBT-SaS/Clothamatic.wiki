@@ -14,21 +14,19 @@ Il progetto risulterà in una gestione di due parti fondamentali: il front-end e
 ## Obiettivi
 1. Gestione capi di abbigliamento nei magazzini
 
-    I. Aggiunta di un prodotto nel sistema
-
-        a. inserimento di un capo
-            - attributi: codice capo, sesso, tipo, taglia, marca, colore, costo, materiale e immagine
-        b. inserimento di un prodotto generico (portafogli, borse, deodorante, trucchi, etc.)
-            - attributi: codice prodotto, tipo, marca, colore, costo, materiale e immagine 
-        c. inserimento di una calzatura
-            - attributi: codice calzatura, sesso, tipo, taglia, marca, colore, costo e immagine
-    II. Ricerca di un prodotto nel sistema
-
-        i. ricerca con singolo elemento
-        ii. ricerca con elementi multipli
-            a. tipo-marca
-            b. tipo-sesso
-            c. tipo-colore
-            d. tipo-costo
-            e. marca-colore
-            f. costo-materiale
+    I. Aggiunta di un prodotto nel sistema<br>
+&emsp;a. inserimento di un capo<br>
+&emsp;&emsp;- attributi: codice capo, sesso, tipo, taglia, marca, colore, costo, materiale e immagine<br>
+&emsp;b. inserimento di un prodotto generico (portafogli, borse, deodorante, trucchi, etc.)<br>
+&emsp;&emsp;- attributi: codice prodotto, tipo, marca, colore, costo, materiale e immagine <br>
+&emsp;c. inserimento di una calzatura<br>
+&emsp;&emsp;- attributi: codice calzatura, sesso, tipo, taglia, marca, colore, costo e immagine<br>
+    II. Ricerca di un prodotto nel sistema<br>
+&emsp;i. ricerca con singolo elemento<br>
+&emsp;ii. ricerca con elementi multipli<br>
+&emsp;&emsp;a. tipo-marca<br>
+&emsp;&emsp;b. tipo-sesso<br>
+&emsp;&emsp;c. tipo-colore<br>
+&emsp;&emsp;d. tipo-costo<br>
+&emsp;&emsp;e. marca-colore<br>
+&emsp;&emsp;f. costo-materiale<br>
