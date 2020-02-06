@@ -12,21 +12,29 @@ Il progetto risulterà in una gestione di due parti fondamentali: il front-end e
 **Uno dei componenti principali a cui dedicare tempo è l’interfaccia front-end. Il prodotto finale dovrà essere user-friendly e facile da utilizzare anche per i meno esperti.**
 
 ## Obiettivi
-1. Gestione capi di abbigliamento nei magazzini
-
-    I. Aggiunta di un prodotto nel sistema<br>
-&emsp;a. inserimento di un capo<br>
-&emsp;&emsp;- attributi: codice capo, sesso, tipo, taglia, marca, colore, costo, materiale e immagine<br>
-&emsp;b. inserimento di un prodotto generico (portafogli, borse, deodorante, trucchi, etc.)<br>
-&emsp;&emsp;- attributi: codice prodotto, tipo, marca, colore, costo, materiale e immagine <br>
-&emsp;c. inserimento di una calzatura<br>
-&emsp;&emsp;- attributi: codice calzatura, sesso, tipo, taglia, marca, colore, costo e immagine<br>
-    II. Ricerca di un prodotto nel sistema<br>
-&emsp;i. ricerca con singolo elemento<br>
-&emsp;ii. ricerca con elementi multipli<br>
-&emsp;&emsp;a. tipo-marca<br>
-&emsp;&emsp;b. tipo-sesso<br>
-&emsp;&emsp;c. tipo-colore<br>
-&emsp;&emsp;d. tipo-costo<br>
-&emsp;&emsp;e. marca-colore<br>
-&emsp;&emsp;f. costo-materiale<br>
+1. Gestione capi di abbigliamento nei magazzini<br>
+&emsp;I. Aggiunta di un prodotto nel sistema<br>
+&emsp;&emsp;a. inserimento di un capo<br>
+&emsp;&emsp;&emsp;- attributi: codice capo, sesso, tipo, taglia, marca, colore, costo, materiale e immagine<br>
+&emsp;&emsp;b. inserimento di un prodotto generico (portafogli, borse, deodorante, trucchi, etc.)<br>
+&emsp;&emsp;&emsp;- attributi: codice prodotto, tipo, marca, colore, costo, materiale e immagine <br>
+&emsp;&emsp;c. inserimento di una calzatura<br>
+&emsp;&emsp;&emsp;- attributi: codice calzatura, sesso, tipo, taglia, marca, colore, costo e immagine<br>
+&emsp;II. Ricerca di un prodotto nel sistema<br>
+&emsp;&emsp;i. ricerca con singolo elemento<br>
+&emsp;&emsp;ii. ricerca con elementi multipli<br>
+&emsp;&emsp;&emsp;a. tipo-marca<br>
+&emsp;&emsp;&emsp;b. tipo-sesso<br>
+&emsp;&emsp;&emsp;c. tipo-colore<br>
+&emsp;&emsp;&emsp;d. tipo-costo<br>
+&emsp;&emsp;&emsp;e. marca-colore<br>
+&emsp;&emsp;&emsp;f. costo-materiale<br>
+&emsp;III. Rimozione di un prodotto dal sistema<br>
+&emsp;&emsp;a.rimozione dalla ricerca<br>
+2. Terminale<br>
+&emsp;I.Componenti Hardware<br>
+&emsp;&emsp;a. Touchscreen<br>
+&emsp;&emsp;b. Scanner codice a barre<br>
+&emsp;&emsp;c. Collegamento alla rete interna tramite scheda Wireless<br>
+&emsp;II.Software<br>
+&emsp;&emsp;a. Clothamatic lato client
