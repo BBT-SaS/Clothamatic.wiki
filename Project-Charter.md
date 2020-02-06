@@ -32,9 +32,11 @@ Il progetto risulterà in una gestione di due parti fondamentali: il front-end e
 &emsp;III. Rimozione di un prodotto dal sistema<br>
 &emsp;&emsp;a.rimozione dalla ricerca<br>
 2. Terminale<br>
-&emsp;I.Componenti Hardware<br>
+&emsp;I. Componenti Hardware<br>
 &emsp;&emsp;a. Touchscreen<br>
 &emsp;&emsp;b. Scanner codice a barre<br>
 &emsp;&emsp;c. Collegamento alla rete interna tramite scheda Wireless<br>
-&emsp;II.Software<br>
-&emsp;&emsp;a. Clothamatic lato client
+&emsp;II. Software<br>
+&emsp;&emsp;a. Interfaccia front-end dedicata ai clienti
+3. Credenziali per i commessi
+&emsp;I. Unica per 
