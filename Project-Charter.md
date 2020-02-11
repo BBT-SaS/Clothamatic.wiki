@@ -51,3 +51,10 @@ Il progetto risulterà in una gestione di due parti fondamentali: il front-end e
 &emsp;&emsp;ii. Eliminazione prodotto<br>
 &emsp;&emsp;iii. Prenotazione prodotto<br>
 
+## Attori Principali e loro ruolo (stakeholders)<br>
+1. Project Manager - Lorenzo Bafunno<br>
+2. Cliente - Challenger Software<br>
+3. Sviluppatori - Tutti i componenti dell'azienda BBT SaS<br>
+4. Autori documenti - Tutti i componenti dell'azienda BBT SaS<br>
+5. Utenti - Clienti che prenotano e comprano capi, amministratore sistema, dipendenti che gestiscono l'inserimento e la rimozione dei capi dal sistema DB, installatori e formatori<br>
+6. Altri - Negozi che ospiteranno i terminali<br>
