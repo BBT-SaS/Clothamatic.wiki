@@ -38,7 +38,7 @@ Il progetto risulterà in una gestione di due parti fondamentali: il front-end e
 &emsp;&emsp;c. Collegamento alla rete interna tramite scheda Wireless<br>
 &emsp;II. Software<br>
 &emsp;&emsp;a. Interfaccia front-end dedicata ai clienti
-3. Clothamatic
+3. Clothamatic<br>
 &emsp;I. Pagina di login<br>
 &emsp;&emsp;i. Login tramite E-Mail & password<br>
 &emsp;&emsp;ii. Login tramite username & password<br>
