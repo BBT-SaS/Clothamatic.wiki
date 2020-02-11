@@ -19,7 +19,7 @@ Gianluca Bozzo aggiunge dettagli alla proposta di progetto: la pianificazione e 
 
 Dopo esserci consultati, il colore scelto è **#482f8f**.
 
-_Relazione 11/2/2020 -_
+_Relazione 11/02/2020 -_
 _Riunione con il PM Gianluca Bozzo_
 
 Il cliente è stato aggiornato sugli avanzamenti della pianificazione. Dopo una breve discussione sul nome del software, battezzato **Clothamatic**, sono stati chiariti i seguenti punti:
