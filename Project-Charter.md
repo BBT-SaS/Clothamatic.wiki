@@ -40,10 +40,11 @@ Il progetto risulterà in una gestione di due parti fondamentali: il front-end e
 &emsp;&emsp;a. Interfaccia front-end dedicata ai clienti
 3. Clothamatic<br>
 &emsp;I. Pagina di login<br>
-&emsp;&emsp;i. Login tramite ID & password<br>
-&emsp;&emsp;ii. Login tramite username & password<br>
-&emsp;&emsp;iii. Richiesta di recupero E-Mail<br>
-&emsp;&emsp;iv. Richiesta di recupero password<br>
+&emsp;&emsp;i. Login<br>
+&emsp;&emsp;&emsp;a. Tramite ID & password<br>
+&emsp;&emsp;&emsp;b. Tramite username & password<br>
+&emsp;&emsp;ii. Richiesta di recupero ID/username<br>
+&emsp;&emsp;iii. Richiesta di recupero password<br>
 &emsp;II. Pagina di inserimento del prodotto<br>
 &emsp;III. Pagina di ricerca del prodotto<br>
 &emsp;&emsp;i. Ricerca prodotto<br>
