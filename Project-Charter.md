@@ -58,3 +58,17 @@ Il progetto risulterà in una gestione di due parti fondamentali: il front-end e
 4. Autori documenti - Tutti i componenti dell'azienda BBT SaS<br>
 5. Utenti - Clienti che prenotano e comprano capi, amministratore sistema, dipendenti che gestiscono l'inserimento e la rimozione dei capi dal sistema DB, installatori e formatori<br>
 6. Altri - Negozi che ospiteranno i terminali<br>
+
+## Ambito del progetto<br>
+I vincoli che l'azienda Challengers Software ci ha dato sono:<br>
+&emsp;I. Interfaccia User-Friendly<br>
+&emsp;&emsp;i. L'applicazione lato server deve essere preferibilmente essere scritta con Java<br>
+&emsp;&emsp;ii. L'interfaccia deve essere semplice e intuitiva<br>
+&emsp;&emsp;iii. L'interfaccia si deve basare sul colore viola (HTML color #482f8f)<br>
+&emsp;II. Sicurezza nei login<br>
+&emsp;III. Terminali in ogni negozio<br>
+&emsp;&emsp;i. I terminali dovranno riconoscere e leggere i codici a barre<br>
+&emsp;&emsp;ii. I terminali dovranno avere un touchscreen<br>
+&emsp;&emsp;iii. I terminali dovranno essere collegati alla rete interna per connettersi al DB<br>
+&emsp;IV. I clienti dovranno aggiungere le loro generalità alla fine della prenotazione del capo richiesto<br>
+&emsp;V. Per i dipendenti che perdono le loro credenziali di accesso dovrà essere disponibile un richiesta di recupero credenziali<br>
