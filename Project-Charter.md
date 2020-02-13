@@ -48,7 +48,7 @@ Il progetto risulterà in una gestione di due parti fondamentali: il front-end e
 &emsp;II. Pagina di inserimento del prodotto<br>
 &emsp;III. Pagina di ricerca del prodotto<br>
 &emsp;&emsp;i. Ricerca prodotto<br>
-&emsp;&emsp;ii. Eliminazione prodotto<br>
+&emsp;&emsp;ii. Eliminazione prodotto (per gli utenti autorizzati)<br>
 &emsp;&emsp;iii. Prenotazione prodotto<br>
 
 ## Attori Principali e loro ruolo (stakeholders)<br>
