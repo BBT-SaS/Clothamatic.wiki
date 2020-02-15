@@ -72,3 +72,8 @@ I vincoli che l'azienda Challengers Software ci ha dato sono:<br>
 &emsp;&emsp;iii. I terminali dovranno essere collegati alla rete interna per connettersi al DB<br>
 &emsp;IV. I clienti dovranno aggiungere le loro generalità alla fine della prenotazione del capo richiesto<br>
 &emsp;V. Per i dipendenti che perdono le loro credenziali di accesso dovrà essere disponibile un richiesta di recupero credenziali<br>
+
+## Analisi dei rischi<br>
+I rischi in cui possiamo incorrere durante lo sviluppo e la progettazione di questo progetto sono:
+&emsp;I. Mancanza di dettagli importanti causati da un'incomprensione o da una mancata richiesta specifica<br>
+&emsp;II. 
