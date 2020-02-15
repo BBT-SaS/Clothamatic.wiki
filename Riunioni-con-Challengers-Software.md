@@ -17,7 +17,7 @@ Gianluca Bozzo aggiunge dettagli alla proposta di progetto: la pianificazione e 
 * Deve essere semplice e intuitivo;
 * Si deve basare sul viola.
 
-Dopo esserci consultati, il colore scelto è **#482f8f**.
+Dopo esserci consultati, il colore scelto è <font color=#482f8f>**#482f8f**</font>.
 
 _Relazione 11/02/2020 -_
 _Riunione con il PM Gianluca Bozzo_
