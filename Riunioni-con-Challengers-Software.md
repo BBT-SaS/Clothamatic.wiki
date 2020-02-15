@@ -1,4 +1,4 @@
-_Relazione 26/11/2019 -_
+``_Relazione 26/11/2019 -_
 _Inizio riunione con il cliente alle 8:15._
 
 Gianluca Bozzo, **Project Manager di Challengers Software**, presenta una richiesta al nostro team. Chiede di realizzare un'architettura client-server per connettere diverse sedi dislocate in diverse città a un DataBase unico. Questo DB, implementato in un'applicazione lato server, offrirà tre principali servizi:
@@ -17,7 +17,7 @@ Gianluca Bozzo aggiunge dettagli alla proposta di progetto: la pianificazione e 
 * Deve essere semplice e intuitivo;
 * Si deve basare sul viola.
 
-Dopo esserci consultati, il colore scelto è <font color="red">#482f8f</font>.
+Dopo esserci consultati, il colore scelto è #482f8f.
 
 _Relazione 11/02/2020 -_
 _Riunione con il PM Gianluca Bozzo_
