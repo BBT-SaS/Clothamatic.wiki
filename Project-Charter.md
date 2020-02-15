@@ -74,9 +74,17 @@ I vincoli che l'azienda Challengers Software ci ha dato sono:<br>
 &emsp;V. Per i dipendenti che perdono le loro credenziali di accesso dovrà essere disponibile un richiesta di recupero credenziali<br>
 
 ## Analisi dei rischi<br>
-I rischi in cui possiamo incorrere durante lo sviluppo e la progettazione di questo progetto sono:
+I rischi in cui possiamo incorrere durante lo sviluppo e la progettazione di questo progetto sono:<br>
 &emsp;I. Mancanza di dettagli importanti causati da un'incomprensione o da una mancata richiesta specifica<br>
 &emsp;II. La qualità del prodotto finale potrebbe non soddisfare le aspettative del cliente<br>
 &emsp;III. Superamento dei tempi previsti a causa di cambi di idee improvvisi del cliente<br>
-&emsp;IV. Superamento del budget causa imprevisti<br>
-&emsp;V. 
+&emsp;IV. Superamento del budget causa spese impreviste<br>
+&emsp;V. Imprevisti tecnici (perdita di dati, errori hardware)<br>
+&emsp;VI. Compromissioni nella sicurezza dei sistemi (accessi non autorizzati al sistema, errori nella gestione della sicurezza)<br>
+
+## Piano logico-temporale<br>
+
+## Piano dei costi<br>
+
+## Milestones<br>
+
