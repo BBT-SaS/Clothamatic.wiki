@@ -56,7 +56,7 @@ Il progetto risulterà in una gestione di due parti fondamentali: il front-end e
 2. Cliente - Azienda Challenger Software<br>
 3. Sviluppatori - Tutti i componenti dell'azienda BBT SaS<br>
 4. Autori documenti - Tutti i componenti dell'azienda BBT SaS<br>
-5. Utenti - Clienti che prenotano e comprano capi, amministratore sistema, dipendenti che gestiscono l'inserimento e la rimozione dei capi dal sistema DB, installatori e formatori<br>
+5. Utenti - Clienti che prenotano e comprano capi, amministratore sistema, dipendenti che gestiscono l'inserimento e la rimozione dei capi dal sistema DB, installatori e formatori (azienda IronBuild)<br>
 6. Altri - Negozi che ospiteranno i terminali<br>
 
 ## Ambito del progetto<br>
@@ -76,4 +76,7 @@ I vincoli che l'azienda Challengers Software ci ha dato sono:<br>
 ## Analisi dei rischi<br>
 I rischi in cui possiamo incorrere durante lo sviluppo e la progettazione di questo progetto sono:
 &emsp;I. Mancanza di dettagli importanti causati da un'incomprensione o da una mancata richiesta specifica<br>
-&emsp;II. 
+&emsp;II. La qualità del prodotto finale potrebbe non soddisfare le aspettative del cliente<br>
+&emsp;III. Superamento dei tempi previsti a causa di cambi di idee improvvisi del cliente<br>
+&emsp;IV. Superamento del budget causa imprevisti<br>
+&emsp;V. 
