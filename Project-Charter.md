@@ -82,6 +82,8 @@ I rischi in cui possiamo incorrere durante lo sviluppo e la progettazione di que
 &emsp;V. Imprevisti tecnici (perdita di dati, errori hardware)<br>
 &emsp;VI. Compromissioni nella sicurezza dei sistemi (accessi non autorizzati al sistema, errori nella gestione della sicurezza)<br>
 
+![WBS-Clothamatic](https://user-images.githubusercontent.com/43414688/74712320-50706700-5226-11ea-8cc5-ddfb8804cfec.png)
+
 ## Piano logico-temporale<br>
 
 ## Piano dei costi<br>
