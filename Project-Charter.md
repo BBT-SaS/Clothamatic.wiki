@@ -73,6 +73,8 @@ I vincoli che l'azienda Challengers Software ci ha dato sono:<br>
 &emsp;IV. I clienti dovranno aggiungere le loro generalità alla fine della prenotazione del capo richiesto<br>
 &emsp;V. Per i dipendenti che perdono le loro credenziali di accesso dovrà essere disponibile un richiesta di recupero credenziali<br>
 
+_Sarà necessaria una dimostrazione di una demo dell'interfaccia grafica, così da poter capire se il prodotto soddisfa le richieste del cliente._
+
 ## Analisi dei rischi<br>
 I rischi in cui possiamo incorrere durante lo sviluppo e la progettazione di questo progetto sono:<br>
 &emsp;I. Mancanza di dettagli importanti causati da un'incomprensione o da una mancata richiesta specifica<br>
@@ -82,12 +84,63 @@ I rischi in cui possiamo incorrere durante lo sviluppo e la progettazione di que
 &emsp;V. Imprevisti tecnici (perdita di dati, errori hardware)<br>
 &emsp;VI. Compromissioni nella sicurezza dei sistemi (accessi non autorizzati al sistema, errori nella gestione della sicurezza)<br>
 
-![WBS-Clothamatic](https://user-images.githubusercontent.com/43414688/77064095-1c33c600-69df-11ea-86bf-6e1f7042b9d7.png)
+![WBS-Clothamatic](https://user-images.githubusercontent.com/43414688/77066129-e1339180-69e2-11ea-8060-e31589230aba.png)
 
 
+## Analisi Risorse Umane
+In totale saranno disponibili 3 persone e ognuna di esse avrà più ruoli:
+
+* Project Manager - Lorenzo Bafunno
+* Tech Manager - Lorenzo Bafunno
+* Lead Designer - Lorenzo Bafunno, Lorenzo Trocchio, Fabio Bufalo
+* Documentation Developer - Lorenzo Bafunno, Lorenzo Trocchio, Fabio Bufalo
+* Tester - Lorenzo Trocchio, Fabio Bufalo
+* Back-end Developer - Lorenzo Bafunno
+* Full-Stack Developer - Lorenzo Trocchio, Fabio Bufalo
+
+Sarà commissionata la costruzione dei terminali a un'azienda esterna, esperta nel settore, in quanto la nostra azienda non ne è capace.
+
+## Matrice delle responsabilità (RACI)
+![RACI](https://user-images.githubusercontent.com/43414688/77065955-86019f00-69e2-11ea-9b25-a3202dea2555.png)
 ## Piano logico-temporale<br>
 
 ## Piano dei costi<br>
 
-## Milestones<br>
+### Costi diretti
+Ipotizzando i costi bisogna tenere conto di:
+* Costi di produzione:
 
+&emsp;1. Dipendenti da pagare: 3<br>
+&emsp;€/mese: 1'200 -> Totale in 3 mesi stimati: 10'800<br>
+### Costi indiretti
+* Spese hardware
+
+&emsp;1. DataBase: dai €2'000 ai €5'000<br>
+&emsp;2. Firewall: dai €1'500 ai €3'000<br>
+&emsp;3. Budget per la costruzione dei terminali: €5'000, massimo €7'000<br>
+
+### Budget imprevisti
+Da riservare a eventi catastrofici che comporterebbero spese impreviste.
+
+Budget stimato: € 5'500
+
+### Previsioni
+Peggiore previsione: 10'800 + 5'000 + 5'500 + 3'000 + 7'0000 = € 30'800
+
+Migliore previsione: 10'800 + 2'000 + 1'500 + 5'500 + 5'000 = € 24'800
+## Milestones<br>
+Analizzando la WBS, si possono definire le seguenti milestones:
+
+1. Firma del contratto con l'azienda che costruirà i terminali
+2. Generazione tabelle DataBase
+3. Stesura HLD Document
+4. Completata stesura dei LLD Documents
+5. Completate pagine Login e di ricerca
+6. Completata User Interface per dipendenti e clienti
+8. Dimostrazione demo al cliente
+7. Assemblaggio dei terminali completato
+8. Testing Alpha completato
+9. Testing Beta completato
+10. Stesura documentazione completata
+11. Installazione on site
+12. Formazione dei dipendenti attuata
