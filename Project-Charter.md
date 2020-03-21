@@ -103,7 +103,7 @@ Sarà commissionata la costruzione dei terminali a un'azienda esterna, esperta n
 ## Matrice delle responsabilità (RACI)
 ![RACI](https://user-images.githubusercontent.com/43414688/77065955-86019f00-69e2-11ea-9b25-a3202dea2555.png)
 ## Piano logico-temporale<br>
-
+![Clothamatic-Gantt](https://user-images.githubusercontent.com/43414688/77230346-e7b53b00-6b93-11ea-94de-7ae7ec3ba572.png)
 ## Piano dei costi<br>
 
 ### Costi diretti
