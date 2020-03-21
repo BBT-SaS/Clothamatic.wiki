@@ -84,7 +84,7 @@ I rischi in cui possiamo incorrere durante lo sviluppo e la progettazione di que
 &emsp;V. Imprevisti tecnici (perdita di dati, errori hardware)<br>
 &emsp;VI. Compromissioni nella sicurezza dei sistemi (accessi non autorizzati al sistema, errori nella gestione della sicurezza)<br>
 
-![WBS-Clothamatic](https://user-images.githubusercontent.com/43414688/77066129-e1339180-69e2-11ea-8060-e31589230aba.png)
+![WBS-Clothamatic](https://user-images.githubusercontent.com/43414688/77230445-83df4200-6b94-11ea-91a7-b2cc3c4467f7.png)
 
 
 ## Analisi Risorse Umane
@@ -101,7 +101,7 @@ In totale saranno disponibili 3 persone e ognuna di esse avrà più ruoli:
 Sarà commissionata la costruzione dei terminali a un'azienda esterna, esperta nel settore, in quanto la nostra azienda non ne è capace.
 
 ## Matrice delle responsabilità (RACI)
-![RACI](https://user-images.githubusercontent.com/43414688/77065955-86019f00-69e2-11ea-9b25-a3202dea2555.png)
+![RACI](https://user-images.githubusercontent.com/43414688/77230441-73c76280-6b94-11ea-97ea-01392402948e.png)
 ## Piano logico-temporale<br>
 ![Clothamatic-Gantt](https://user-images.githubusercontent.com/43414688/77230346-e7b53b00-6b93-11ea-94de-7ae7ec3ba572.png)
 ## Piano dei costi<br>
