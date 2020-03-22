@@ -125,7 +125,7 @@ Da riservare a eventi catastrofici che comporterebbero spese impreviste.
 Budget stimato: € 5'500
 
 ### Previsioni
-Peggiore previsione: 10'800 + 5'000 + 5'500 + 3'000 + 7'0000 = € 30'800
+Peggiore previsione: 10'800 + 5'000 + 5'500 + 3'000 + 7'000 = € 30'800
 
 Migliore previsione: 10'800 + 2'000 + 1'500 + 5'500 + 5'000 = € 24'800
 ## Milestones<br>
