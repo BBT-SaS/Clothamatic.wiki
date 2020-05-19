@@ -31,6 +31,7 @@ Il progetto risulterà in una gestione di due parti fondamentali: il front-end e
 &emsp;&emsp;&emsp;f. costo-materiale<br>
 &emsp;III. Rimozione di un prodotto dal sistema<br>
 &emsp;&emsp;a.rimozione dalla ricerca<br>
+&emsp;IV. Annullamento di una qualsiasi richiesta dal sistema<br>
 2. Terminale<br>
 &emsp;I. Componenti Hardware<br>
 &emsp;&emsp;a. Touchscreen<br>
